@@ -1,9 +1,14 @@
 # start up bot 
-.env and write it \n
-token= discord bot token \n
-dbltoken=top gg token \n
-JISHAKU_NO_UNDERSCORE=true \n
-db=mongodb url \n
+.env and write it 
+
+token= discord bot token 
+
+dbltoken=top gg token 
+
+JISHAKU_NO_UNDERSCORE=true 
+
+db=mongodb url 
+
 
 click start.bat or python bot.py
 # donate
